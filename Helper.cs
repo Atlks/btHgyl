@@ -830,4 +830,12 @@ namespace 皇冠娱乐
             return zodiacs[age - 1];
         }
     }
+
+    internal class AccountsTransactions
+    {
+        internal static async Task<string?> GetContractTransactionInfo(string address, int limit, string contractAddress, bool onlyTo)
+        {
+            throw new NotImplementedException();
+        }
+    }
 }

@@ -179,3 +179,4 @@ C:\皇冠娱乐\obj\Debug\net8.0\皇冠娱乐.csproj.CoreCompileInputs.cache
 C:\皇冠娱乐\obj\Debug\net8.0\皇冠娱乐.dll
 C:\皇冠娱乐\obj\Debug\net8.0\refint\皇冠娱乐.dll
 C:\皇冠娱乐\obj\Debug\net8.0\皇冠娱乐.pdb
+c:\皇冠娱乐\obj\Debug\net8.0\皇冠娱乐.sourcelink.json

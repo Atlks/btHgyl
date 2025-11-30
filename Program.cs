@@ -240,14 +240,17 @@ namespace 皇冠娱乐
 
 
               // 1. 构建 TronNet 的依赖注入容器
-        var services = new ServiceCollection();
+           //   todo
+             // new ServiceCollection
+        var services  = new ServiceCollection();
 
         services.AddTronNet(x =>
         {
             x.Network = TronNetwork.Shasta;        // 使用 Shasta Testnet
-            x.FullNode = "https://api.shasta.trongrid.io";
-            x.SolidityNode = "https://api.shasta.trongrid.io";
-            x.EventServer = "https://api.shasta.trongrid.io";
+           //todo
+           // x.FullNode = "https://api.shasta.trongrid.io";
+           // x.SolidityNode = "https://api.shasta.trongrid.io";
+          //  x.EventServer = "https://api.shasta.trongrid.io";
         });
 
         IServiceProvider provider = services.BuildServiceProvider();

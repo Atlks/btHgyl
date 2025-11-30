@@ -5,6 +5,8 @@ using Telegram.Bot;
 using Telegram.Bot.Types;
 using Telegram.Bot.Types.Enums;
 using Telegram.Bot.Types.ReplyMarkups;
+using TronNet.Protocol;
+
 //using Tron.FullNodeHttpApi;
 using 皇冠娱乐.Games;
 
