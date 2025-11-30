@@ -1,0 +1,514 @@
+[
+  {
+    "Num": 1,
+    "Res": [
+      "bar",
+      "bar",
+      "bar"
+    ]
+  },
+  {
+    "Num": 2,
+    "Res": [
+      "grape",
+      "bar",
+      "bar"
+    ]
+  },
+  {
+    "Num": 3,
+    "Res": [
+      "lemon",
+      "bar",
+      "bar"
+    ]
+  },
+  {
+    "Num": 4,
+    "Res": [
+      "7",
+      "bar",
+      "bar"
+    ]
+  },
+  {
+    "Num": 5,
+    "Res": [
+      "bar",
+      "grape",
+      "bar"
+    ]
+  },
+  {
+    "Num": 6,
+    "Res": [
+      "grape",
+      "grape",
+      "bar"
+    ]
+  },
+  {
+    "Num": 7,
+    "Res": [
+      "lemon",
+      "grape",
+      "bar"
+    ]
+  },
+  {
+    "Num": 8,
+    "Res": [
+      "7",
+      "grape",
+      "bar"
+    ]
+  },
+  {
+    "Num": 9,
+    "Res": [
+      "bar",
+      "lemon",
+      "bar"
+    ]
+  },
+  {
+    "Num": 10,
+    "Res": [
+      "grape",
+      "lemon",
+      "bar"
+    ]
+  },
+  {
+    "Num": 11,
+    "Res": [
+      "lemon",
+      "lemon",
+      "bar"
+    ]
+  },
+  {
+    "Num": 12,
+    "Res": [
+      "7",
+      "lemon",
+      "bar"
+    ]
+  },
+  {
+    "Num": 13,
+    "Res": [
+      "bar",
+      "7",
+      "bar"
+    ]
+  },
+  {
+    "Num": 14,
+    "Res": [
+      "grape",
+      "7",
+      "bar"
+    ]
+  },
+  {
+    "Num": 15,
+    "Res": [
+      "lemon",
+      "7",
+      "bar"
+    ]
+  },
+  {
+    "Num": 16,
+    "Res": [
+      "7",
+      "7",
+      "bar"
+    ]
+  },
+  {
+    "Num": 17,
+    "Res": [
+      "bar",
+      "bar",
+      "grape"
+    ]
+  },
+  {
+    "Num": 18,
+    "Res": [
+      "grape",
+      "bar",
+      "grape"
+    ]
+  },
+  {
+    "Num": 19,
+    "Res": [
+      "lemon",
+      "bar",
+      "grape"
+    ]
+  },
+  {
+    "Num": 20,
+    "Res": [
+      "7",
+      "bar",
+      "grape"
+    ]
+  },
+  {
+    "Num": 21,
+    "Res": [
+      "bar",
+      "grape",
+      "grape"
+    ]
+  },
+  {
+    "Num": 22,
+    "Res": [
+      "grape",
+      "grape",
+      "grape"
+    ]
+  },
+  {
+    "Num": 23,
+    "Res": [
+      "lemon",
+      "grape",
+      "grape"
+    ]
+  },
+  {
+    "Num": 24,
+    "Res": [
+      "7",
+      "grape",
+      "grape"
+    ]
+  },
+  {
+    "Num": 25,
+    "Res": [
+      "bar",
+      "lemon",
+      "grape"
+    ]
+  },
+  {
+    "Num": 26,
+    "Res": [
+      "grape",
+      "lemon",
+      "grape"
+    ]
+  },
+  {
+    "Num": 27,
+    "Res": [
+      "lemon",
+      "lemon",
+      "grape"
+    ]
+  },
+  {
+    "Num": 28,
+    "Res": [
+      "7",
+      "lemon",
+      "grape"
+    ]
+  },
+  {
+    "Num": 29,
+    "Res": [
+      "bar",
+      "7",
+      "grape"
+    ]
+  },
+  {
+    "Num": 30,
+    "Res": [
+      "grape",
+      "7",
+      "grape"
+    ]
+  },
+  {
+    "Num": 31,
+    "Res": [
+      "lemon",
+      "7",
+      "grape"
+    ]
+  },
+  {
+    "Num": 32,
+    "Res": [
+      "7",
+      "7",
+      "grape"
+    ]
+  },
+  {
+    "Num": 33,
+    "Res": [
+      "bar",
+      "bar",
+      "lemon"
+    ]
+  },
+  {
+    "Num": 34,
+    "Res": [
+      "grape",
+      "bar",
+      "lemon"
+    ]
+  },
+  {
+    "Num": 35,
+    "Res": [
+      "lemon",
+      "bar",
+      "lemon"
+    ]
+  },
+  {
+    "Num": 36,
+    "Res": [
+      "7",
+      "bar",
+      "lemon"
+    ]
+  },
+  {
+    "Num": 37,
+    "Res": [
+      "bar",
+      "grape",
+      "lemon"
+    ]
+  },
+  {
+    "Num": 38,
+    "Res": [
+      "grape",
+      "grape",
+      "lemon"
+    ]
+  },
+  {
+    "Num": 39,
+    "Res": [
+      "lemon",
+      "grape",
+      "lemon"
+    ]
+  },
+  {
+    "Num": 40,
+    "Res": [
+      "7",
+      "grape",
+      "lemon"
+    ]
+  },
+  {
+    "Num": 41,
+    "Res": [
+      "bar",
+      "lemon",
+      "lemon"
+    ]
+  },
+  {
+    "Num": 42,
+    "Res": [
+      "grape",
+      "lemon",
+      "lemon"
+    ]
+  },
+  {
+    "Num": 43,
+    "Res": [
+      "lemon",
+      "lemon",
+      "lemon"
+    ]
+  },
+  {
+    "Num": 44,
+    "Res": [
+      "7",
+      "lemon",
+      "lemon"
+    ]
+  },
+  {
+    "Num": 45,
+    "Res": [
+      "bar",
+      "7",
+      "lemon"
+    ]
+  },
+  {
+    "Num": 46,
+    "Res": [
+      "grape",
+      "7",
+      "lemon"
+    ]
+  },
+  {
+    "Num": 47,
+    "Res": [
+      "lemon",
+      "7",
+      "lemon"
+    ]
+  },
+  {
+    "Num": 48,
+    "Res": [
+      "7",
+      "7",
+      "lemon"
+    ]
+  },
+  {
+    "Num": 49,
+    "Res": [
+      "bar",
+      "bar",
+      "7"
+    ]
+  },
+  {
+    "Num": 50,
+    "Res": [
+      "grape",
+      "bar",
+      "7"
+    ]
+  },
+  {
+    "Num": 51,
+    "Res": [
+      "lemon",
+      "bar",
+      "7"
+    ]
+  },
+  {
+    "Num": 52,
+    "Res": [
+      "7",
+      "bar",
+      "7"
+    ]
+  },
+  {
+    "Num": 53,
+    "Res": [
+      "bar",
+      "grape",
+      "7"
+    ]
+  },
+  {
+    "Num": 54,
+    "Res": [
+      "grape",
+      "grape",
+      "7"
+    ]
+  },
+  {
+    "Num": 55,
+    "Res": [
+      "lemon",
+      "grape",
+      "7"
+    ]
+  },
+  {
+    "Num": 56,
+    "Res": [
+      "7",
+      "grape",
+      "7"
+    ]
+  },
+  {
+    "Num": 57,
+    "Res": [
+      "bar",
+      "lemon",
+      "7"
+    ]
+  },
+  {
+    "Num": 58,
+    "Res": [
+      "grape",
+      "lemon",
+      "7"
+    ]
+  },
+  {
+    "Num": 59,
+    "Res": [
+      "lemon",
+      "lemon",
+      "7"
+    ]
+  },
+  {
+    "Num": 60,
+    "Res": [
+      "7",
+      "lemon",
+      "7"
+    ]
+  },
+  {
+    "Num": 61,
+    "Res": [
+      "bar",
+      "7",
+      "7"
+    ]
+  },
+  {
+    "Num": 62,
+    "Res": [
+      "grape",
+      "7",
+      "7"
+    ]
+  },
+  {
+    "Num": 63,
+    "Res": [
+      "lemon",
+      "7",
+      "7"
+    ]
+  },
+  {
+    "Num": 64,
+    "Res": [
+      "7",
+      "7",
+      "7"
+    ]
+  }
+]
