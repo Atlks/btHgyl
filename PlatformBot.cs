@@ -5,7 +5,9 @@ using Telegram.Bot;
 using Telegram.Bot.Types;
 using Telegram.Bot.Types.Enums;
 using Telegram.Bot.Types.ReplyMarkups;
-using TronNet.Protocol;
+
+
+
 
 //using Tron.FullNodeHttpApi;
 using 皇冠娱乐.Games;
@@ -3042,6 +3044,24 @@ namespace 皇冠娱乐
             // 最后一个数保证和为原始整数
             result[5] = Math.Round(num, 2);
             return result;
+        }
+    }
+
+    internal class Transactions
+    {
+        internal static async Task<string> BroadcastTransactionAsync(object signedTransaction)
+        {
+            throw new NotImplementedException();
+        }
+
+        internal static async Task<string?> CreateTransactionAsync(string v1, string v2, decimal v3, bool v4)
+        {
+            throw new NotImplementedException();
+        }
+
+        internal static object SignTransaction(string v, string tronPrivateKey)
+        {
+            throw new NotImplementedException();
         }
     }
 }

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("皇冠娱乐")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d36ab0440370d6054532192012256c270ec121e8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aaf60f8c959acaeb697910ec4e02982573ad8fd0")]
 [assembly: System.Reflection.AssemblyProductAttribute("皇冠娱乐")]
 [assembly: System.Reflection.AssemblyTitleAttribute("皇冠娱乐")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

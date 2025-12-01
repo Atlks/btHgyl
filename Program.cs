@@ -15,6 +15,8 @@ using Telegram.Bot.Types.ReplyMarkups;
 using TronNet;
 using TronNet.Crypto;
 using Message = Telegram.Bot.Types.Message;
+using Microsoft.Extensions.DependencyInjection;
+
 
 namespace 皇冠娱乐
 {
@@ -242,15 +244,16 @@ namespace 皇冠娱乐
               // 1. 构建 TronNet 的依赖注入容器
            //   todo
              // new ServiceCollection
-        var services  = new ServiceCollection();
+           //  Iser
+        var services  = new Microsoft.Extensions.DependencyInjection.ServiceCollection();
 
         services.AddTronNet(x =>
         {
-            x.Network = TronNetwork.Shasta;        // 使用 Shasta Testnet
+            x.Network = TronNetwork.TestNet;        // 使用 Shasta Testnet
            //todo
-           // x.FullNode = "https://api.shasta.trongrid.io";
-           // x.SolidityNode = "https://api.shasta.trongrid.io";
-          //  x.EventServer = "https://api.shasta.trongrid.io";
+          //  x.FullNode = "https://api.shasta.trongrid.io";
+          // x.SolidityNode = "https://api.shasta.trongrid.io";
+         //   x.EventServer = "https://api.shasta.trongrid.io";
         });
 
         IServiceProvider provider = services.BuildServiceProvider();
@@ -258,7 +261,9 @@ namespace 皇冠娱乐
         string tronUsdtContractAddress = string.Empty;
 
         // 2. 判断当前是否是 Shasta 测试网
-        if (provider.GetService<TronNetOptions>().Network == TronNetwork.Shasta)
+        // if (provider.GetService<TronNetOptions>().Network == TronNetwork.Shasta)
+       //todo 
+        if (provider.GetService<TronNetOptions>().Network == TronNetwork_Shasta)
         {
             tronUsdtContractAddress = "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t";
         }
@@ -3933,9 +3938,10 @@ namespace 皇冠娱乐
         services.AddTronNet(options =>
         {
             options.Network = TronNetwork.MainNet;  // 或 TronNetwork.Shasta
-            options.FullNode = "https://api.trongrid.io";
-            options.SolidityNode = "https://api.trongrid.io";
-            options.EventServer = "https://api.trongrid.io";
+          //todo
+          //  options.FullNode = "https://api.trongrid.io";
+          //  options.SolidityNode = "https://api.trongrid.io";
+          //  options.EventServer = "https://api.trongrid.io";
         });
 
         var provider = services.BuildServiceProvider();
