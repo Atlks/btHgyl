@@ -262,8 +262,8 @@ namespace 皇冠娱乐
 
         // 2. 判断当前是否是 Shasta 测试网
         // if (provider.GetService<TronNetOptions>().Network == TronNetwork.Shasta)
-       //todo 
-        if (provider.GetService<TronNetOptions>().Network == TronNetwork_Shasta)
+       //todo TronNetwork.Shasta
+        if (provider.GetService<TronNetOptions>().Network == TronNetwork.TestNet)
         {
             tronUsdtContractAddress = "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t";
         }
@@ -3934,8 +3934,8 @@ namespace 皇冠娱乐
                     {
 
                            // 初始化 DI
-        var services = new ServiceCollection();
-        services.AddTronNet(options =>
+        var services2 = new Microsoft.Extensions.DependencyInjection.ServiceCollection();
+        services2.AddTronNet(options =>
         {
             options.Network = TronNetwork.MainNet;  // 或 TronNetwork.Shasta
           //todo
@@ -3944,9 +3944,9 @@ namespace 皇冠娱乐
           //  options.EventServer = "https://api.trongrid.io";
         });
 
-        var provider = services.BuildServiceProvider();
+        var provider3 = services2.BuildServiceProvider();
 
-        var walletClient = provider.GetRequiredService<IWalletClient>();
+        var walletClient = provider3.GetRequiredService<IWalletClient>();
 
         // 发送 TRX 转账的 TronNet 版本
         string from = "TTTTTX8kc1f12HexiiEWabE8u5fjhC62TT";
