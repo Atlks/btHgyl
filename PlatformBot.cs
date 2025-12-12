@@ -3047,21 +3047,5 @@ namespace 皇冠娱乐
         }
     }
 
-    internal class Transactions
-    {
-        internal static async Task<string> BroadcastTransactionAsync(object signedTransaction)
-        {
-            throw new NotImplementedException();
-        }
-
-        internal static async Task<string?> CreateTransactionAsync(string v1, string v2, decimal v3, bool v4)
-        {
-            throw new NotImplementedException();
-        }
-
-        internal static object SignTransaction(string v, string tronPrivateKey)
-        {
-            throw new NotImplementedException();
-        }
-    }
+   
 }
